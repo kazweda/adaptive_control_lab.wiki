@@ -4,6 +4,7 @@
 
 ## ナビゲーション
 - [Terminology](Terminology) — 用語集（極配置制御則、定常状態、RLS、STR、PID、離散時間制御 ほか）
+- [PID-Tuning-Guide](PID-Tuning-Guide) — PIDゲイン（Kp/Ki/Kd）の意味とプリセット解説（アプリ画面のヘルプリンク先）
 - [STR-Control](STR-Control) — STR制御の仕組みと極配置制御則の解説（Issue #40 関連）
 - [Control-Theory-Basics](Control-Theory-Basics) — 制御理論の基礎（単位円内の極、安定性、応答特性）
 - [Project Docs (GitHub)](https://github.com/kazweda/adaptive_control_lab/tree/main/docs) — 開発プロセスや品質基準
@@ -12,11 +13,12 @@
 - **初心者向け**
   1. Terminology（用語をざっと把握）
   2. Control-Theory-Basics（安定性と極の直感を掴む）
-  3. STR-Control（本プロジェクト特有の流れを理解）
+  3. PID-Tuning-Guide（PIDゲインの動かし方を理解）
+  4. STR-Control（本プロジェクト特有の流れを理解）
 
 - **開発者向け**
   1. Terminology（プロジェクト固有用語を揃える）
-  2. STR-Control（実装と設計意図を確認）
+  2. PID-Tuning-Guide / STR-Control（実装と設計意図を確認）
   3. Project Docs（開発手順・品質ポリシー・テスト要件）
 
 ## よく見るトピック
